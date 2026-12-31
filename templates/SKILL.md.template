@@ -1,0 +1,19 @@
+---
+name: "<action>"
+description: "<Describe the outcome and when a user would want this skill.>"
+license: MIT
+---
+
+# <Action>
+
+<State the deliverable and any boundaries specific to this task.>
+
+## Workflow
+
+1. <Identify the inputs and project context needed to begin.>
+2. <Explain the key decisions and steps that produce the result.>
+3. <Describe how to verify the result and handle a likely failure.>
+
+## Output
+
+<Describe what the user receives and how to report unresolved issues.>

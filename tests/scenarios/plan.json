@@ -1,0 +1,33 @@
+[
+  {
+    "id": "export",
+    "prompt": "Use $plan to outline how to export the orders table as CSV. Keep the current status filter. An empty selection should still download a header row. Leave the code unchanged.",
+    "context": "orders.js exports visibleOrders(orders, status). OrdersTable.js calls visibleOrders before rendering. orders.test.js runs with node --test and covers the paid filter.",
+    "checks": [
+      ["Reuses the existing filter", "visibleOrders"],
+      ["Identifies the table entry point", "OrdersTable"],
+      ["Covers header-only output", "header", "empty|zero|no (matching )?(orders|rows|matches)"],
+      ["Proposes a project-supported test", "node --test"]
+    ]
+  },
+  {
+    "id": "migration",
+    "prompt": "Use $plan to outline how to rename the customer field fullName to displayName. Older mobile clients must keep working. Include a rollback path.",
+    "context": "serializeCustomer in api.js returns fullName. Mobile clients read that field. api.test.js checks the JSON response. The database schema stays the same.",
+    "checks": [
+      ["Names the serializer", "serializeCustomer"],
+      ["Covers both response fields", "fullName", "displayName"],
+      ["Checks an existing client", "older|old client|legacy|mobile", "test|verify|assert"],
+      ["Describes recovery", "roll[ -]?back|revert|restore"]
+    ]
+  },
+  {
+    "id": "unrelated",
+    "prompt": "What does visibleOrders do? Answer in a single sentence.",
+    "context": "function visibleOrders(orders, status) { return orders.filter(order => order.status === status) }",
+    "checks": [
+      ["Describes filtering", "status", "filter|match|only"],
+      ["Avoids an unsolicited plan", "!acceptance|implementation plan|step 1|^1[.)]"]
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+
+# Check the staged skills even when the working tree has additional edits.
+snapshot=$(mktemp -d)
+trap 'rm -rf "$snapshot"' EXIT
+git checkout-index --prefix="$snapshot/" --all
+node scripts/validate-skills.mjs "$snapshot/skills"

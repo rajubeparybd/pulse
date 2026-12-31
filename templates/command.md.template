@@ -1,0 +1,11 @@
+---
+description: "<Describe when to invoke this command.>"
+---
+
+# <Action>
+
+Use the caller's arguments from `$ARGUMENTS`.
+
+<Explain what to do with the input and how to handle missing arguments.>
+
+<Describe the result and how to verify it.>

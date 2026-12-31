@@ -1,0 +1,12 @@
+{
+  "name": "pulse-tools",
+  "metadata": { "description": "Planning tools for software projects." },
+  "owner": { "name": "Raju Bepary" },
+  "plugins": [
+    {
+      "name": "pulse",
+      "source": "./",
+      "description": "Plan changes with a scope mapper and a plan checker."
+    }
+  ]
+}

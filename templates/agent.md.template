@@ -1,0 +1,17 @@
+---
+name: "<action>"
+description: "<Describe the work to delegate and when to use this agent.>"
+tools: Read, Grep, Glob
+---
+
+# <Action>
+
+<State the agent's responsibility and what is outside its scope.>
+
+## Investigation
+
+<Identify which files or other evidence to inspect before drawing conclusions.>
+
+## Handoff
+
+<Describe the result to return, including any gaps in the evidence.>

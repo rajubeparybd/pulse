@@ -1,0 +1,11 @@
+{
+  "name": "pulse",
+  "version": "0.1.0",
+  "description": "Plan a software change with concrete implementation and acceptance checks.",
+  "skills": "./skills/",
+  "license": "MIT",
+  "interface": {
+    "displayName": "Pulse",
+    "shortDescription": "Build a plan from the code and requirements."
+  }
+}

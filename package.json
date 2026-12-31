@@ -1,0 +1,27 @@
+{
+  "name": "pulse-skills",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.20.0"
+  },
+  "scripts": {
+    "create": "node scripts/create.mjs",
+    "skill:create": "node scripts/create.mjs skill",
+    "agent:create": "node scripts/create.mjs agent",
+    "command:create": "node scripts/create.mjs command",
+    "hook:create": "node scripts/create.mjs hook",
+    "validate": "node scripts/catalog.mjs --check",
+    "catalog:generate": "node scripts/catalog.mjs",
+    "skill:validate": "node scripts/validate-skills.mjs",
+    "skill:test": "node --test tests/*.test.mjs",
+    "test": "npm run validate && npm run skill:test",
+    "benchmark": "node scripts/benchmark.mjs"
+  },
+  "devDependencies": {
+    "markdown-it": "15.3.0",
+    "skills": "1.13.1",
+    "yaml": "2.9.1"
+  }
+}
