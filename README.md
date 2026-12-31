@@ -45,7 +45,7 @@ codex plugin marketplace add rajubeparybd/pulse
 codex plugin add pulse@pulse-tools
 ```
 
-**Claude Code** includes the skill plus two read-only agents. The scope mapper traces affected code and the plan checker compares a plan against requirements. Run this command in Claude Code.
+**Claude Code** includes the skill through its plugin. Run this command in Claude Code.
 
 ```text
 /plugin install pulse --marketplace rajubeparybd/pulse
@@ -59,8 +59,6 @@ The Skills CLI installs individual skills. Agents, commands and hooks use the pl
 | Type | Name | Purpose |
 | --- | --- | --- |
 | Skill | [`plan`](skills/plan/SKILL.md) | Turn a feature request, bug report, or refactor into a codebase-specific implementation plan with ordered steps and acceptance checks. Use when the user asks how to approach a change, break work into tasks, or plan before coding. |
-| Agent | [`plan-checker`](agents/plan-checker.md) | Check a proposed implementation plan against its original requirements and the repository when asked to evaluate plan coverage. |
-| Agent | [`scope-mapper`](agents/scope-mapper.md) | Map the code paths affected by a proposed change when the user requests a scope assessment before planning. |
 <!-- /pulse:catalog -->
 
 ## Create a component
@@ -85,11 +83,6 @@ pulse/
 ├── skills/                         # Independently installable skills
 │   └── plan/
 │       └── SKILL.md                # Instructions and metadata
-├── agents/                         # Claude Code agent definitions
-├── commands/                       # Claude Code slash commands
-├── hooks/                          # Plugin automation
-│   ├── hooks.json                  # Events and registered handlers
-│   └── scripts/                     # Node.js hook handlers
 ├── templates/                      # Starting files for each component
 ├── scripts/                        # Generator, validation and benchmarks
 ├── tests/
